@@ -5,7 +5,6 @@ name: Publish
 #
 # 发版门禁只挂在 `package.json#scripts.prepublishOnly` 上（npm publish 一定执行它），
 # 所以本地 / CI / 手工 `npm publish` 走的是同一条路径、同一个脚本
-# （真源 CortexOS/scripts/release-gate/prepublish-gate.mjs，本仓一份拷贝）。
 # 判据只保留一份，就不在这里再抄一遍 need 数组。
 on:
   push:
