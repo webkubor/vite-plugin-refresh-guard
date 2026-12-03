@@ -1,13 +1,21 @@
-# vite-plugin-refresh-guard
+<h1 align="center">vite-plugin-refresh-guard</h1>
 
-[中文](./README.md) | English
+<p align="center"><a href="README.md">简体中文</a> / <strong>English</strong></p>
 
-[![CI](https://github.com/webkubor/vite-plugin-refresh-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/webkubor/vite-plugin-refresh-guard/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/vite-plugin-refresh-guard.svg)](https://www.npmjs.com/package/vite-plugin-refresh-guard)
-[![license](https://img.shields.io/npm/l/vite-plugin-refresh-guard.svg)](./LICENSE)
-[![vite](https://img.shields.io/badge/vite-%3E%3D4%20%3C9-646CFF?logo=vite&logoColor=white)](https://vitejs.dev)
-[![vue](https://img.shields.io/badge/vue-%3E%3D3-4FC08D?logo=vue.js&logoColor=white)](https://vuejs.org)
-[![react](https://img.shields.io/badge/react-%3E%3D18-61DAFB?logo=react&logoColor=white)](https://react.dev)
+<p align="center">Silent refresh, toast-then-refresh, or blocking modal: decide what happens after a deploy in one line of Vite config.</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/vite-plugin-refresh-guard"><img alt="npm version" src="https://img.shields.io/npm/v/vite-plugin-refresh-guard?style=flat"></a>
+  <a href="https://www.npmjs.com/package/vite-plugin-refresh-guard"><img alt="npm downloads" src="https://img.shields.io/npm/dm/vite-plugin-refresh-guard?style=flat"></a>
+  <a href="https://github.com/webkubor/vite-plugin-refresh-guard/actions/workflows/ci.yml?query=branch%3Amain"><img alt="CI status on main" src="https://img.shields.io/github/actions/workflow/status/webkubor/vite-plugin-refresh-guard/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="LICENSE"><img alt="license" src="https://img.shields.io/github/license/webkubor/vite-plugin-refresh-guard?style=flat"></a>
+</p>
+
+<p align="center">
+  <strong><a href="#install">Install</a></strong> · <a href="#quick-start">Quick start</a> · <a href="LICENSE">MIT License</a>
+</p>
+
+## Why This
 
 Configurable "there's a new version, here's what happens next" for Vite apps.
 
@@ -27,7 +35,7 @@ drifts every time someone touches it. Framework-agnostic core, thin Vue and Reac
 npm i -D vite-plugin-refresh-guard
 ```
 
-`vue`, `react`/`react-dom`, and `vite` are peer dependencies — install whichever you actually use.
+`vue`, `react`/`react-dom`, and `vite` are peer dependencies — install whichever you actually use (vite >=4 <10, vue >=3, react >=18).
 
 ## Minimal example
 

@@ -1,23 +1,18 @@
-<h1 align="center">🔄 vite-plugin-refresh-guard</h1>
+<h1 align="center">vite-plugin-refresh-guard</h1>
+
+<p align="center"><strong>简体中文</strong> / <a href="README.en.md">English</a></p>
+
+<p align="center">部署了新版本，接下来怎么办——把这件事变成一行配置：静默刷新 / 提示后刷新 / 弹窗阻断三选一写进 config；核心逻辑与框架无关，Vue 与 React 各一层薄适配。</p>
 
 <p align="center">
-  <strong>部署了新版本，接下来怎么办 —— 把这件事变成一行配置。</strong><br>
-  静默刷新 / 提示后刷新 / 弹窗阻断，三选一写进 config；<br>
-  核心逻辑与框架无关，Vue 与 React 各一层薄适配。
+  <a href="https://www.npmjs.com/package/vite-plugin-refresh-guard"><img alt="npm 版本" src="https://img.shields.io/npm/v/vite-plugin-refresh-guard?style=flat"></a>
+  <a href="https://www.npmjs.com/package/vite-plugin-refresh-guard"><img alt="npm 下载量" src="https://img.shields.io/npm/dm/vite-plugin-refresh-guard?style=flat"></a>
+  <a href="https://github.com/webkubor/vite-plugin-refresh-guard/actions/workflows/ci.yml?query=branch%3Amain"><img alt="main 分支 CI 状态" src="https://img.shields.io/github/actions/workflow/status/webkubor/vite-plugin-refresh-guard/ci.yml?branch=main&style=flat&label=CI"></a>
+  <a href="LICENSE"><img alt="许可证" src="https://img.shields.io/github/license/webkubor/vite-plugin-refresh-guard?style=flat"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/vite-plugin-refresh-guard"><img src="https://img.shields.io/npm/v/vite-plugin-refresh-guard?style=for-the-badge&color=4d6bfe&logo=npm&label=npm" alt="npm" /></a>
-  <a href="https://www.npmjs.com/package/vite-plugin-refresh-guard"><img src="https://img.shields.io/npm/dm/vite-plugin-refresh-guard?style=for-the-badge&color=6d7f9c&label=downloads" alt="downloads" /></a>
-  <a href="https://github.com/webkubor/vite-plugin-refresh-guard/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/webkubor/vite-plugin-refresh-guard/ci.yml?style=for-the-badge&label=CI" alt="CI" /></a>
-  <img src="https://img.shields.io/badge/vite-%3E%3D4%20%3C9-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="vite" />
-  <img src="https://img.shields.io/badge/vue-%3E%3D3-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white" alt="vue" />
-  <img src="https://img.shields.io/badge/react-%3E%3D18-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="react" />
-  <img src="https://img.shields.io/badge/license-MIT-777?style=for-the-badge" alt="MIT" />
-</p>
-
-<p align="center">
-  <a href="./README.en.md">English</a> | 中文
+  <strong><a href="#安装">安装</a></strong> · <a href="#快速开始">快速上手</a> · <a href="LICENSE">MIT 许可证</a>
 </p>
 
 ## Why This
@@ -45,7 +40,7 @@
 npm i -D vite-plugin-refresh-guard
 ```
 
-`vue`、`react`/`react-dom`、`vite` 都是 peerDependency——用哪个装哪个。
+`vue`、`react`/`react-dom`、`vite` 都是 peerDependency——用哪个装哪个（vite >=4 <10、vue >=3、react >=18）。
 
 ## 最小示例
 
