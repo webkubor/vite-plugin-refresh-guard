@@ -15,6 +15,10 @@
   <strong><a href="#install">Install</a></strong> · <a href="#quick-start">Quick start</a> · <a href="LICENSE">MIT License</a>
 </p>
 
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/vite-plugin-refresh-guard/shot-update-modal.png" width="720" alt="A page still on v1.3.2 after v1.4.0 was deployed: modal-blocking mode shows the update dialog with what changed">
+</p>
+
 ## Why This
 
 Configurable "there's a new version, here's what happens next" for Vite apps.
