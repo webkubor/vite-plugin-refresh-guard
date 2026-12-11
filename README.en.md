@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/vite-plugin-refresh-guard/shot-update-modal.png" width="720" alt="A page still on v1.3.2 after v1.4.0 was deployed: modal-blocking mode shows the update dialog with what changed">
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/vite-plugin-refresh-guard/shot-update-modal.png" width="720" alt="A page still on v1.3.2 after v1.4.0 was deployed: modal-blocking mode shows the update dialog with what changed">
 </p>
 
 ## Why This

@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/vite-plugin-refresh-guard/shot-update-modal.png" width="720" alt="页面停在 v1.3.2 时部署了 v1.4.0：modal-blocking 档弹出更新弹窗，列出这一版改了什么">
+  <img src="https://cdn.jsdelivr.net/gh/webkubor/free-imgbed@main/projects/vite-plugin-refresh-guard/shot-update-modal.png" width="720" alt="页面停在 v1.3.2 时部署了 v1.4.0：modal-blocking 档弹出更新弹窗，列出这一版改了什么">
 </p>
 
 ## Why This
